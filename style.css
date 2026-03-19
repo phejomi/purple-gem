@@ -1,0 +1,21 @@
+h1
+{
+    background-color: rgb(178, 129, 224);
+    color: azure;
+    text-align: center;
+    text-decoration:dotted;
+}
+body{background-color: rgb(190, 216, 98);
+    
+}
+
+h2 {
+    text-align: center;
+}
+
+img{
+   
+        display: block;      
+        margin: 0 auto;      
+    
+}
